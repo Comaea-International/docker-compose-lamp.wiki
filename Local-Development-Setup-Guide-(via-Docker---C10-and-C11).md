@@ -18,8 +18,19 @@ Clone repositories to their respective paths
 * Docker `{doc_root}/docker-compose-lamp`
 
 # 3. Docker Settings
-In the `docker-compose-lamp` directory
-* Edit `.env` and update as needed
+## Choose version and copy `docker-compose.yml` file
+In the `docker-compose-lamp` directory, under `setup/c11` folder
+* Copy `docker-compose.yml` and overwrite into main directory
+
+## Choose version and copy `.env` file
+* for Windows
+  * Copy `sample-comaea-c10-c11-win.env` into `.env` on main directory
+* for MacOS - Intel (TODO)
+  * Copy `sample-comaea-c10-c11-mac-intel.env` into `.env` on main directory
+* for MacOS - Apple Silicon
+  * Copy `sample-comaea-c10-c11-mac-apple.env` into `.env` on main directory
+
+## Edit `.env` and update as needed
 ```
 CAKEPHP_DOCUMENT_ROOT={doc_root}/comaea/cakephp
 LARAVEL_DOCUMENT_ROOT={doc_root}/comaea/laravel-comaea-api
@@ -37,36 +48,4 @@ Add this entry to `/etc/hosts`
 ```
 127.0.0.1 dev.comaea.se
 127.0.0.1:8000 dev.comaea-laravel.se
-```
-
-# 6. CakePHP Configuration
-## Configuration files
-Edit and make copies from default files
-* `{doc_root}/comaea/cakephp/authorize/db.php`
-* `{doc_root}/comaea/cakephp/authorize/config.php`
-* `{doc_root}/comaea/cakephp/authorize/authorize.php`
-* `{doc_root}/comaea/cakephp/CAKEPHP.BASE/app/config/database.php`
-* `{doc_root}/comaea/cakephp/CAKEPHP.BASE/app/config/local.php`
-* `{doc_root}/comaea/cakephp/inc/Database/Database.php`
-
-## Assets
-Copy and unzip assets to root directory
-* `user_images`
-* `user_logo`
-* `user_photo`
-
-## Symbolic Links
-Create symbolic links from each branch to the main assets folder
-```
-ln -s {doc_root}/comaea/user_images {doc_root}/comaea/cakephp/images
-ln -s {doc_root}/comaea/user_logo {doc_root}/comaea/cakephp/logo
-ln -s {doc_root}/comaea/user_photo {doc_root}/comaea/cakephp/photo
-ln -s {doc_root}/comaea/storage {doc_root}/comaea/cakephp/storage
-ln -s {doc_root}/comaea/equipment_photo {doc_root}/comaea/cakephp/equipment_photo
-```
-
-# PHP Configuration (OBSOLETE)
-Enable these modules/features in PHP via php.ini
-```
-short_open_tag = On
 ```
