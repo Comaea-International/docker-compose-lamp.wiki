@@ -47,5 +47,5 @@ docker-compose up -d
 Add this entry to `/etc/hosts`
 ```
 127.0.0.1 dev.comaea.se
-127.0.0.1:8000 dev.comaea-laravel.se
+127.0.0.1:8000 dev.comaea-api.se
 ```
