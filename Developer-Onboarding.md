@@ -10,7 +10,7 @@
 * https://github.com/Comaea-International/docker-compose-lamp/wiki/System-Architecture
 
 # Docker Setup
-* This is the guide to setup all of the Comaea servers via Docker
+* This is the guide to setup all of the Comaea containers via Docker
 * https://github.com/Comaea-International/docker-compose-lamp/wiki/Local-Development-Setup-Guide-(via-Docker---C10-and-C11)
 
 # Git
@@ -24,6 +24,14 @@
 
 ## Git Commands
 * https://github.com/Comaea-International/cakephp/wiki/Git-Commands
+
+# Developer Tools
+* Visual Studio Code
+*
+
+# Code Formatting Rules
+* Visual Studio Code allows users to share their workspace configurations to the entire team. (For implementation)
+* https://github.com/Comaea-International/cakephp/wiki/Code-Formatting-Rules
 
 # Security
 ## Development Security Protocols
