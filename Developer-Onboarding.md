@@ -1,7 +1,11 @@
-# Comaea Email
-* Request from Per or Karin
+# Communications
+* Comaea Email
+  * Request from Per or Karin
+* Skype
+* Zoom
 
-# Jira
+# Issue Tracking Management
+## Jira
 * This is our issue tracking management system. Please use your Comaea email here.
 * [Comaea Development Board](https://comaea.atlassian.net/jira/software/c/projects/COMAEA/boards/17)
 
