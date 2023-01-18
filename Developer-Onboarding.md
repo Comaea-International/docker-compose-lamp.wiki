@@ -32,3 +32,6 @@
 
 ## GDPR Protocol
 * https://github.com/Comaea-International/cakephp/wiki/GDPR-Protocol
+
+# Accessibility
+* https://github.com/Comaea-International/cakephp/wiki/Accessibility
