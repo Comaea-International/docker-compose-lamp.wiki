@@ -1,0 +1,34 @@
+# Comaea Email
+* Request from Per or Karin
+
+# Jira
+* This is our issue tracking management system. Please use your Comaea email here.
+* [Comaea Development Board](https://comaea.atlassian.net/jira/software/c/projects/COMAEA/boards/17)
+
+# System Architecture
+* Diagrams showing C10 and C11 architectures
+* https://github.com/Comaea-International/docker-compose-lamp/wiki/System-Architecture
+
+# Docker Setup
+* This is the guide to setup all of the Comaea servers via Docker
+* https://github.com/Comaea-International/docker-compose-lamp/wiki/Local-Development-Setup-Guide-(via-Docker---C10-and-C11)
+
+# Git
+## Github
+* Developer must enable Two-Factor Authentication to be access to the repositories
+* Developer must review/refer to the wikis
+
+## Git Flow
+* Generally, we will be following C10's flow for other projects
+* https://github.com/Comaea-International/cakephp/wiki/Git-Flow
+
+## Git Commands
+* https://github.com/Comaea-International/cakephp/wiki/Git-Commands
+
+# Security
+## Development Security Protocols
+* We must make sure that code is safe against these kinds of vulnerabilities
+* https://github.com/Comaea-International/cakephp/wiki/Security-Protocol
+
+## GDPR Protocol
+* https://github.com/Comaea-International/cakephp/wiki/GDPR-Protocol
