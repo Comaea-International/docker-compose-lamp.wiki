@@ -27,7 +27,8 @@
 
 # Developer Tools
 * Visual Studio Code
-*
+* Docker
+* Chrome
 
 # Code Formatting Rules
 * Visual Studio Code allows users to share their workspace configurations to the entire team. (For implementation)
