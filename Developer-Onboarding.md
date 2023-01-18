@@ -13,7 +13,7 @@
 * This is the guide to setup all of the Comaea containers via Docker
 * https://github.com/Comaea-International/docker-compose-lamp/wiki/Local-Development-Setup-Guide-(via-Docker---C10-and-C11)
 
-# Git
+# Code Management
 ## Github
 * Developer must enable Two-Factor Authentication to be access to the repositories
 * Developer must review/refer to the wikis
