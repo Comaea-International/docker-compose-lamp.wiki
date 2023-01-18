@@ -14,7 +14,9 @@ brew install docker-compose
 # 2. Local Repository Paths
 Clone repositories to their respective paths
 * CakePHP `{doc_root}/comaea/cakephp`
-* Laravel`{doc_root}/comaea/laravel-comaea-api`
+* Laravel `{doc_root}/comaea/laravel-api`
+* React (Web) `{doc_root}/comaea/react-web`
+* React (Mobile) `{doc_root}/comaea/react-mobile`
 * Docker `{doc_root}/docker-compose-lamp`
 
 # 3. Docker Settings
@@ -33,7 +35,9 @@ In the `docker-compose-lamp` directory, under `setup/c11` folder
 ## Edit `.env` and update as needed
 ```
 CAKEPHP_DOCUMENT_ROOT={doc_root}/comaea/cakephp
-LARAVEL_DOCUMENT_ROOT={doc_root}/comaea/laravel-comaea-api
+LARAVEL_DOCUMENT_ROOT={doc_root}/comaea/laravel-api
+REACT_WEB_DOCUMENT_ROOT={doc_root}/comaea/react-web
+REACT_MOBILE_DOCUMENT_ROOT={doc_root}/comaea/react-mobile
 
 HOST_MACHINE_IP_ADDRESS=127.0.0.1
 ```
@@ -45,6 +49,11 @@ docker-compose up -d
 
 # 5. Host File
 For Mac, add this entry to `/etc/hosts`
+```
+127.0.0.1 dev.comaea.se
+127.0.0.1:8000 dev.comaea-api.se
+```
+For Windows, add this entry to `C:\Windows\System32\Drivers\etc\hosts`
 ```
 127.0.0.1 dev.comaea.se
 127.0.0.1:8000 dev.comaea-api.se
