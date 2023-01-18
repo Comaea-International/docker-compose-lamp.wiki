@@ -5,9 +5,9 @@
 * Zoom
 
 # Issue Tracking Management
-## Jira
-* This is our issue tracking management system. Please use your Comaea email here.
-* [Comaea Development Board](https://comaea.atlassian.net/jira/software/c/projects/COMAEA/boards/17)
+* Jira
+  * This is our issue tracking management system. Please use your Comaea email here.
+  * [Comaea Development Board](https://comaea.atlassian.net/jira/software/c/projects/COMAEA/boards/17)
 
 # System Architecture
 * Diagrams showing C10 and C11 architectures
