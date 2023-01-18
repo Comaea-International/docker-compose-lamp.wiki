@@ -48,12 +48,8 @@ docker-compose up -d
 ```
 
 # 5. Host File
-For Mac, add this entry to `/etc/hosts`
-```
-127.0.0.1 dev.comaea.se
-127.0.0.1:8000 dev.comaea-api.se
-```
-For Windows, add this entry to `C:\Windows\System32\Drivers\etc\hosts`
+* For Mac, add this entry to `/etc/hosts`
+* For Windows, add this entry to `C:\Windows\System32\Drivers\etc\hosts`
 ```
 127.0.0.1 dev.comaea.se
 127.0.0.1:8000 dev.comaea-api.se
