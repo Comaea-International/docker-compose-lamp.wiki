@@ -18,6 +18,7 @@ Clone repositories to their respective paths
 * React (Web) `{doc_root}/comaea/react-web`
 * React (Mobile) `{doc_root}/comaea/react-mobile`
 * Docker `{doc_root}/docker-compose-lamp`
+  * branch to use: `dev-setup/comaea`
 
 # 3. Docker Settings
 ## Choose version and copy `docker-compose.yml` file
