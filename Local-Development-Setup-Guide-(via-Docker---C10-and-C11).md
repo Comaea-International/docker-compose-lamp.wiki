@@ -1,10 +1,12 @@
 # 1. Software Requirements
-Install the following
-* git
-* docker
-* docker-compose
+* Install the following
+  * git
+  * docker
+  * docker-compose
+* Alternatively, you can also install by downloading Docker Desktop
+  * https://www.docker.com/products/docker-desktop/
 
-via Homebrew
+* If installing via Homebrew, use the ff commands below
 ```
 brew install git
 brew install docker
@@ -12,32 +14,27 @@ brew install docker-compose
 ```
 
 # 2. Local Repository Paths
-Clone repositories to their respective paths
-* CakePHP `{doc_root}/comaea/cakephp`
-* Laravel `{doc_root}/comaea/laravel-api`
-* React (Web) `{doc_root}/comaea/react-web`
-* React (Mobile) `{doc_root}/comaea/react-mobile`
-* Docker `{doc_root}/docker-compose-lamp`
-  * branch to use: `dev-setup/comaea`
-
-## Folder Structure
+* Clone `docker-compose-lamp` first
 ```
-{doc_root}
-    | comaea
-        | cakephp
-        | laravel-api
-        | react-web
-        | react-mobile
-    | docker-compose-lamp
+git clone git@github.com:Comaea-International/docker-compose-lamp.git
 ```
+* Go into the directory and locate `www`
+* Clone C10 and C11 projects into this folder
+```
+git clone git@github.com:Comaea-International/cakephp.git
+git clone git@github.com:Comaea-International/laravel-api.git
+git clone git@github.com:Comaea-International/react-mobile.git
+git clone git@github.com:Comaea-International/react-web.git
+```
+* Your directory should look similar to this
 ```
 {doc_root}
     | docker-compose-lamp
         | www
             | cakephp
             | laravel-api
-            | react-web
             | react-mobile
+            | react-web
 ```
 
 # 3. Docker Settings
