@@ -46,7 +46,7 @@ In the `docker-compose-lamp` directory, under `setup/c11` folder
 
 ## Edit `.env` and update as needed
 ```
-CAKEPHP_DOCUMENT_ROOT={doc_root}/comaea/cakephp
+CAKEPHP_DOCUMENT_ROOT={doc_root}/comaea
 LARAVEL_DOCUMENT_ROOT={doc_root}/comaea/laravel-api
 REACT_WEB_DOCUMENT_ROOT={doc_root}/comaea/react-web
 REACT_MOBILE_DOCUMENT_ROOT={doc_root}/comaea/react-mobile
