@@ -30,6 +30,15 @@ Clone repositories to their respective paths
         | react-mobile
     | docker-compose-lamp
 ```
+```
+{doc_root}
+    | docker-compose-lamp
+        | www
+            | cakephp
+            | laravel-api
+            | react-web
+            | react-mobile
+```
 
 # 3. Docker Settings
 ## Choose version and copy `docker-compose.yml` file
