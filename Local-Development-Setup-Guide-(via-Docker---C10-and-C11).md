@@ -20,6 +20,17 @@ Clone repositories to their respective paths
 * Docker `{doc_root}/docker-compose-lamp`
   * branch to use: `dev-setup/comaea`
 
+## Folder Structure
+```
+{doc_root}
+    | comaea
+        | cakephp
+        | laravel-api
+        | react-web
+        | react-mobile
+    | docker-compose-lamp
+```
+
 # 3. Docker Settings
 ## Choose version and copy `docker-compose.yml` file
 In the `docker-compose-lamp` directory, under `setup/c11` folder
