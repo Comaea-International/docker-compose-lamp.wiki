@@ -38,7 +38,7 @@ git clone git@github.com:Comaea-International/react-web.git
 ```
 
 # 3. Docker Settings
-## Choose version and copy `docker-compose.yml` file
+## Choose a version and copy `docker-compose.yml` file
 In the `docker-compose-lamp` directory, under `setup/c11` folder
 * Copy `docker-compose.yml` and overwrite into main directory
 
