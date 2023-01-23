@@ -39,7 +39,7 @@ git clone git@github.com:Comaea-International/react-web.git
 
 # 3. Docker Settings
 ## YAML file
-* Under `setup/c11` folder, copy the `docker-compose.yml` file and overwrite into the main directory.
+* Under `setup/comaea` folder, copy the `docker-compose.yml` file and overwrite into the main directory.
 
 ## .env file
 * For Windows
