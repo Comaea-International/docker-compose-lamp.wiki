@@ -69,4 +69,6 @@ docker-compose up -d
 ```
 127.0.0.1 dev.comaea.se
 127.0.0.1:8000 dev.comaea-api.se
+127.0.0.1:3000 dev.comaea11.se
+127.0.0.1:3001 dev.m.comaea11.se
 ```
