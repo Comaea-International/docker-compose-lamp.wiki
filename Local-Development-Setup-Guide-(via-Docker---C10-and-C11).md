@@ -44,10 +44,16 @@ git clone git@github.com:Comaea-International/react-web.git
 ## .env file
 * For Windows
   * Copy `sample-comaea-c10-c11-win.env` into `.env` on main directory
+```
+cp setup/comaea/sample-comaea-c10-c11-win.env .env
+```
 * For MacOS - Intel (TODO)
   * Copy `sample-comaea-c10-c11-mac-intel.env` into `.env` on main directory
 * For MacOS - Apple Silicon
   * Copy `sample-comaea-c10-c11-mac-apple.env` into `.env` on main directory
+```
+cp setup/comaea/sample-comaea-c10-c11-mac-apple.env .env
+```
 
 ## Custom paths
 * If folder paths are not the same as Step2, edit `.env` and update as needed.
