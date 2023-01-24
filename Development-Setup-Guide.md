@@ -37,7 +37,16 @@ git clone git@github.com:Comaea-International/react-web.git
             | react-web
 ```
 
-# 3. Docker Settings
+# 3. Configurations
+## CakePHP (Comaea 10)
+* Follow guide to setup connection to database, symlinks to assets
+* https://github.com/Comaea-International/cakephp/wiki/Development-Setup-Guide
+
+## Laravel API (Comaea 11)
+* Follow guide to setup connection to database
+* https://github.com/Comaea-International/laravel-api/wiki/Development-Setup-Guide
+
+# 4. Docker Settings
 ## YAML file
 * Under `setup/comaea` folder, copy the `docker-compose.yml` file and overwrite into the main directory.
 
@@ -64,12 +73,12 @@ REACT_MOBILE_DOCUMENT_ROOT={doc_root}/comaea/react-mobile
 REACT_WEB_DOCUMENT_ROOT={doc_root}/comaea/react-web
 ```
 
-# 4. Run Docker Container
+# 5. Run Docker Container
 ```
 docker-compose up -d
 ```
 
-# 5. Host File
+# 6. Host File
 * For Mac, add this entry to `/etc/hosts`
 * For Windows, add this entry to `C:\Windows\System32\Drivers\etc\hosts`
 ```
