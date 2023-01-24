@@ -49,17 +49,20 @@ git clone git@github.com:Comaea-International/react-web.git
 # 4. Docker Settings
 ## YAML file
 * Under `setup/comaea` folder, copy the `docker-compose.yml` file and overwrite into the main directory.
+```
+cp setup/comaea/docker-compose.yml docker-compose.yml
+```
 
 ## .env file
-* For Windows
-  * Copy `sample-comaea-c10-c11-win.env` into `.env` on main directory
+* For Windows, copy `sample-comaea-c10-c11-win.env` into `.env` on main directory
 ```
 cp setup/comaea/sample-comaea-c10-c11-win.env .env
 ```
-* For MacOS - Intel (TODO)
-  * Copy `sample-comaea-c10-c11-mac-intel.env` into `.env` on main directory
-* For MacOS - Apple Silicon
-  * Copy `sample-comaea-c10-c11-mac-apple.env` into `.env` on main directory
+* For MacOS (with Intel processor), copy `sample-comaea-c10-c11-mac-intel.env` into `.env` on main directory
+```
+cp setup/comaea/sample-comaea-c10-c11-mac-intel.env .env
+```
+* For MacOS (with Apple Silicon Chip), copy `sample-comaea-c10-c11-mac-apple.env` into `.env` on main directory
 ```
 cp setup/comaea/sample-comaea-c10-c11-mac-apple.env .env
 ```
