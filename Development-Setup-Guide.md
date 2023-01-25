@@ -69,7 +69,7 @@ cp setup/comaea/sample-comaea-c10-c11-mac-apple.env .env
 
 ## Custom paths
 * If folder paths are not the same as Step2, edit `.env` file and update as needed.
-```
+```ini
 CAKEPHP_DOCUMENT_ROOT={doc_root}/comaea
 LARAVEL_DOCUMENT_ROOT={doc_root}/comaea/laravel-api
 REACT_MOBILE_DOCUMENT_ROOT={doc_root}/comaea/react-mobile
