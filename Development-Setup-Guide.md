@@ -47,13 +47,8 @@ git clone git@github.com:Comaea-International/react-web.git
 * https://github.com/Comaea-International/laravel-api/wiki/Development-Setup-Guide
 
 # 4. Docker Settings
-## YAML file
-* Under `setup/development` folder, copy the `docker-compose.yml` file and overwrite into the main directory.
-```
-cp setup/development/docker-compose.yml docker-compose.yml
-```
-
-## .env file
+## Local Setup
+### .env file
 * For Windows, copy `.env.windows` into `.env` on main directory
 ```
 cp setup/development/.env.windows .env
@@ -66,6 +61,25 @@ cp setup/development/.env.mac-intel .env
 ```
 cp setup/development/.env.mac-apple .env
 ```
+
+### YAML file
+* Under `setup/development` folder, copy the `docker-compose.yml` file and overwrite into the main directory.
+```
+cp setup/development/docker-compose.yml docker-compose.yml
+```
+
+## Server Setup
+### Integration
+```
+cp setup/server/int/.env .env
+cp setup/server/int/docker-compose.yml docker-compose.yml
+```
+* int-nr.m.comaea.com
+* int-nr.m.comaea.se
+* int-nr.m.syngenta.comaea.com
+* int-nr.api.comaea.com
+* int-nr.api.comaea.se
+* int-nr.api.syngenta.comaea.com
 
 ## Custom paths
 * If folder paths are not the same as Step2, edit `.env` file and update as needed.
