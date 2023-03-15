@@ -3,3 +3,17 @@
 
 # Comaea 11 - Services (Docker)
 ![Comaea System Architecture Diagram-Page-2 drawio](https://user-images.githubusercontent.com/241910/213155567-33e01084-2a93-4e54-8e60-9d7c3f779053.png)
+
+# Comaea 11 - Domains
+## Web
+* int-nr.c11.comaea.com
+
+## Mobile
+* int-nr.m.comaea.com
+* int-nr.m.comaea.se
+* int-nr.m.syngenta.comaea.com
+
+## API
+* int-nr.api.comaea.com
+* int-nr.api.comaea.se
+* int-nr.api.syngenta.comaea.com
