@@ -7,6 +7,8 @@
 # Comaea 11 - Domains
 ## Web
 * [int-nr.c11.comaea.com](int-nr.c11.comaea.com)
+  * IP: `212.23.220.74`
+  * Port: `3000`
 
 ## Mobile
 * int-nr.m.comaea.com
