@@ -48,31 +48,24 @@ git clone git@github.com:Comaea-International/react-web.git
 
 # 4. Docker Settings
 ## Local Setup
-### .env file
-* For Windows, copy `.env.windows` into `.env` on main directory
+### `.env` and `docker-compose.yml` file
+* For Windows
 ```
-cp setup/development/.env.windows .env
+sh -v scripts/docker/use-dev-windows.sh
 ```
-* For MacOS (with Intel processor), copy `.env.mac-intel` into `.env` on main directory
+* For MacOS (with Intel processor)
 ```
-cp setup/development/.env.mac-intel .env
+sh -v scripts/docker/use-dev-mac-intel.sh
 ```
-* For MacOS (with Apple Silicon Chip), copy `.env.mac-apple` into `.env` on main directory
+* For MacOS (with Apple Silicon Chip)
 ```
-cp setup/development/.env.mac-apple .env
-```
-
-### YAML file
-* Under `setup/development` folder, copy the `docker-compose.yml` file and overwrite into the main directory.
-```
-cp setup/development/docker-compose.yml docker-compose.yml
+sh -v scripts/docker/use-dev-mac-apple.sh
 ```
 
 ## Server Setup
 ### Integration
 ```
-cp setup/server/int/.env .env
-cp setup/server/int/docker-compose.yml docker-compose.yml
+sh -v scripts/docker/use-int.sh
 ```
 * int-nr.m.comaea.com
 * int-nr.m.comaea.se
