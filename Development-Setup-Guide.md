@@ -35,6 +35,7 @@ git clone git@github.com:Comaea-International/react-web.git
             | laravel-api
             | react-mobile
             | react-web
+            | storage
 ```
 
 # 3. Configurations
