@@ -48,17 +48,18 @@ git clone git@github.com:Comaea-International/react-web.git
 * https://github.com/Comaea-International/laravel-api/wiki/Development-Setup-Guide
 
 # 4. Docker Settings
+* The ff script will copy the needed `.env` and `docker-compose.yml` files to root folder
+
 ## Local Setup
-### `.env` and `docker-compose.yml` file
-* For Windows
+### For Windows
 ```
 sh -v scripts/docker/use-dev-windows.sh
 ```
-* For MacOS (with Intel processor)
+### For MacOS (with Intel processor)
 ```
 sh -v scripts/docker/use-dev-mac-intel.sh
 ```
-* For MacOS (with Apple Silicon Chip)
+### For MacOS (with Apple Silicon Chip)
 ```
 sh -v scripts/docker/use-dev-mac-apple.sh
 ```
